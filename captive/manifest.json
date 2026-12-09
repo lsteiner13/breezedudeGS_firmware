@@ -1,0 +1,8 @@
+[
+  {
+    "type": "bd-gs-beta",
+    "version": "0.7.5",
+    "bin": "https://lsteiner13.github.io/breezedudeGS_firmware/captive/gs/beta/0.7.5/firmware.bin",
+    "www": "https://lsteiner13.github.io/breezedudeGS_firmware/captive/gs/beta/0.7.5/www.bin"
+  }
+]
